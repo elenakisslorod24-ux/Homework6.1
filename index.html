@@ -24,7 +24,7 @@
             margin: 0;
         }
         table {
-            width: 100dvw;
+            width: 100vw;
             min-height: 100px;
         }
         table,
@@ -34,22 +34,32 @@
         }
         td {
             height: 50px;
+            font-size: 24px;
+            vertical-align: middle;
+            width: 10px;
+            min-width: 50px;
         }
     </style>
 </head>
 <body>
  <table>
     <tr>
-        <td class="white"></td>
-        <td class="white"></td>
-        <td class="yellow"></td>
-        <td rowspan="2" class="white"></td>
+        <td class="white" colspan="2"></td>
+        <td class="white" colspan="1"></td>
+        <td class="yellow" colspan="2"></td>
+        <td rowspan="3" class="white"></td>
     </tr>
     <tr>
         <td class="white"></td>
-        <td class="red"></td>
-        <td class="yellow"></td>
+        <td class="red" colspan="2" rowspan="2"></td>
+        <td class="yellow" colspan="2"></td>
     </tr>
+     <tr>
+<td class="white" rowspan="2"></td>
+<td class="white"></td>
+<td class="white"></td>
+     </tr>
+
  </table>   
 </body>
 </html>
